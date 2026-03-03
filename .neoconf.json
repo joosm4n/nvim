@@ -11,13 +11,5 @@
         "enabled": true
       }
     }
-<<<<<<< HEAD
-=======
-  },
-  "lspconfig": {
-    "lua_ls": {
-      "Lua.format.enable": false
-    }
->>>>>>> origin/main
   }
 }
